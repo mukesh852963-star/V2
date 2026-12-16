@@ -1,4 +1,4 @@
-package com.example.app404
+package com.example.appV2
 
 import androidx.room.Dao
 import androidx.room.Insert

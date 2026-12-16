@@ -1,4 +1,4 @@
-package com.example.app404
+package com.example.appV2
 
 import android.view.accessibility.AccessibilityNodeInfo
 
@@ -29,7 +29,7 @@ class BookingParser {
     fun parseLines(packageName: String, lines: List<String>, explicitAcceptText: String? = null): ParsedBooking? {
         if (lines.isEmpty()) return null
         val pkg = packageName.lowercase()
-        if (pkg == "com.example.app404") return null
+        if (pkg == "com.example.appV2") return null
         val targets = when {
             pkg.contains("uber") -> UBER_ACCEPT
             pkg.contains("rapido") -> RAPIDO_ACCEPT
@@ -95,7 +95,7 @@ class BookingParser {
     fun parse(root: AccessibilityNodeInfo?): ParsedBooking? {
         if (root == null) return null
         val pkg = root.packageName?.toString()?.lowercase() ?: return null
-        if (pkg == "com.example.app404") return null
+        if (pkg == "com.example.appV2") return null
 
         val lines = mutableListOf<String>()
         collectLines(root, lines)

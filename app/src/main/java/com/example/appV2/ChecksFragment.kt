@@ -1,4 +1,4 @@
-package com.example.app404
+package com.example.appV2
 
 import android.accessibilityservice.AccessibilityServiceInfo
 import android.content.Context
@@ -14,7 +14,7 @@ import androidx.lifecycle.lifecycleScope
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
 import java.util.Calendar
-import com.example.app404.databinding.FragmentChecksBinding
+import com.example.appV2.databinding.FragmentChecksBinding
 
 class ChecksFragment : Fragment() {
 

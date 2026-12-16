@@ -1,4 +1,4 @@
-name: Build 404 APK
+name: Build V2 APK
 
 on:
   push:
@@ -32,7 +32,7 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: 404-debug-apk
+          name: V2-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
 
       - name: Publish Latest APK to GitHub Release

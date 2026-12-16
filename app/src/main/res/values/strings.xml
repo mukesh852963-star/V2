@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">404</string>
-    <string name="accessibility_service_name">404 Booking Accessibility</string>
+    <string name="app_name">V2</string>
+    <string name="accessibility_service_name">V2 Booking Accessibility</string>
     <string name="accessibility_service_description">Catches booking cards before anyone else</string>
 
     <string name="status_title">Status</string>
@@ -9,7 +9,7 @@
     <string name="activity_title">Activity</string>
     <string name="checks_title">Checks</string>
 
-    <string name="app_title">404</string>
+    <string name="app_title">V2</string>
     <string name="app_subtitle">Catches the bookings you want, before anyone else</string>
 
     <string name="service_force_stopped">Service force-stopped / inactive</string>
@@ -33,8 +33,8 @@
     <string name="engine_card">Engine</string>
     <string name="engine_on">ON</string>
     <string name="engine_off">OFF</string>
-    <string name="turn_on">Turn 404 on</string>
-    <string name="turn_off">Turn 404 off</string>
+    <string name="turn_on">Turn V2 on</string>
+    <string name="turn_off">Turn V2 off</string>
 
     <string name="booking_type_bike">Bike</string>
     <string name="booking_type_auto">Auto</string>

@@ -1,4 +1,4 @@
-package com.example.app404
+package com.example.appV2
 
 import org.json.JSONArray
 import java.util.Locale

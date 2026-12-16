@@ -1,9 +1,9 @@
-package com.example.app404
+package com.example.appV2
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
-import com.example.app404.databinding.ItemBookingLogBinding
+import com.example.appV2.databinding.ItemBookingLogBinding
 import java.util.ArrayList
 import java.util.List
 import java.util.Locale

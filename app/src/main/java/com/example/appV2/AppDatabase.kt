@@ -1,4 +1,4 @@
-package com.example.app404
+package com.example.appV2
 
 import android.content.Context
 import androidx.room.Database
@@ -19,7 +19,7 @@ abstract class AppDatabase : RoomDatabase() {
                 INSTANCE ?: Room.databaseBuilder(
                     context.applicationContext,
                     AppDatabase::class.java,
-                    "404_db"
+                    "V2_db"
                 ).fallbackToDestructiveMigration()
                     .build().also { INSTANCE = it }
             }

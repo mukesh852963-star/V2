@@ -1,4 +1,4 @@
-package com.example.app404
+package com.example.appV2
 
 import android.accessibilityservice.AccessibilityServiceInfo
 import android.app.UiAutomation
@@ -44,7 +44,7 @@ object ShizukuDaemon {
 
         Executors.newSingleThreadExecutor().execute {
             try {
-                val server = ServerSocket(40499, 1, InetAddress.getByName("127.0.0.1"))
+                val server = ServerSocket(V299, 1, InetAddress.getByName("127.0.0.1"))
                 while (true) {
                     val client = server.accept()
                     outWriter = PrintWriter(client.getOutputStream(), true)

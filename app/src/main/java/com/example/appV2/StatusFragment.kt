@@ -1,4 +1,4 @@
-package com.example.app404
+package com.example.appV2
 
 import android.accessibilityservice.AccessibilityServiceInfo
 import android.content.Context
@@ -16,7 +16,7 @@ import android.widget.Toast
 import androidx.core.content.ContextCompat
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.lifecycleScope
-import com.example.app404.databinding.FragmentStatusBinding
+import com.example.appV2.databinding.FragmentStatusBinding
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch
 import java.util.Calendar
@@ -287,7 +287,7 @@ class StatusFragment : Fragment() {
         }
 
         binding.heroBadge.text = if (engineOn) "ON" else "OFF"
-        binding.heroTitle.text = if (engineOn) "404 is running ($mode)" else "404 is paused"
+        binding.heroTitle.text = if (engineOn) "V2 is running ($mode)" else "V2 is paused"
         binding.heroSubtitle.text = if (engineOn) {
             if (mode == "ACTIVE") "Matching bookings will be accepted automatically"
             else "Monitoring bookings and logging rule decisions"
@@ -300,7 +300,7 @@ class StatusFragment : Fragment() {
         binding.engineStatus.setTextColor(
             context.resources.getColor(if (engineOn) R.color.green_accept else R.color.red_reject, null)
         )
-        binding.btnToggleEngine.text = if (engineOn) "Turn 404 off" else "Turn 404 on"
+        binding.btnToggleEngine.text = if (engineOn) "Turn V2 off" else "Turn V2 on"
     }
 
     companion object {

@@ -1,4 +1,4 @@
-package com.example.app404
+package com.example.appV2
 
 import android.accessibilityservice.AccessibilityServiceInfo
 import android.app.NotificationChannel
@@ -163,7 +163,7 @@ class OverlayService : Service() {
         val next = !prefs.engineEnabled()
         prefs.saveEngineEnabled(next)
         updateOverlayState()
-        Toast.makeText(this, if (next) "404 ON" else "404 OFF", Toast.LENGTH_SHORT).show()
+        Toast.makeText(this, if (next) "V2 ON" else "V2 OFF", Toast.LENGTH_SHORT).show()
     }
 
     private fun updateOverlayState() {
@@ -205,7 +205,7 @@ class OverlayService : Service() {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             val channel = NotificationChannel(
                 "overlay_channel",
-                "404 Overlay Service",
+                "V2 Overlay Service",
                 NotificationManager.IMPORTANCE_LOW
             )
             getSystemService(NotificationManager::class.java).createNotificationChannel(channel)
@@ -216,7 +216,7 @@ class OverlayService : Service() {
     private fun startForegroundServiceWithNotification() {
         val channelId = createNotificationChannel()
         val notification = NotificationCompat.Builder(this, channelId)
-            .setContentTitle("404 Active")
+            .setContentTitle("V2 Active")
             .setContentText("Floating controller running")
             .setSmallIcon(android.R.drawable.ic_menu_compass)
             .setOngoing(true)

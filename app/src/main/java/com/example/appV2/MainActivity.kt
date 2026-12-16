@@ -1,10 +1,10 @@
-package com.example.app404
+package com.example.appV2
 
 import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
-import com.example.app404.databinding.ActivityMainBinding
+import com.example.appV2.databinding.ActivityMainBinding
 
 class MainActivity : AppCompatActivity() {
 

@@ -15,7 +15,7 @@
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="404"
+            android:text="V2"
             android:textColor="@color/text_primary"
             android:textSize="26sp"
             android:textStyle="bold" />
@@ -60,7 +60,7 @@
                     android:id="@+id/hero_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="404 is paused"
+                    android:text="V2 is paused"
                     android:textColor="@color/text_primary"
                     android:textSize="17sp"
                     android:textStyle="bold" />
@@ -196,7 +196,7 @@
                 android:layout_height="48dp"
                 android:layout_marginTop="12dp"
                 android:background="@drawable/bg_blue_pill"
-                android:text="Turn 404 on"
+                android:text="Turn V2 on"
                 android:textAllCaps="false"
                 android:textColor="@color/white"
                 android:textSize="15sp"

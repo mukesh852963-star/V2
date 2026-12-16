@@ -1,6 +1,6 @@
 import pathlib, re
 
-src = pathlib.Path("app/src/main/java/com/example/app404")
+src = pathlib.Path("app/src/main/java/com/example/appV2")
 
 # 1. RulesPrefs.kt: Append Extra Tip methods cleanly before closing brace
 rp = src / "RulesPrefs.kt"

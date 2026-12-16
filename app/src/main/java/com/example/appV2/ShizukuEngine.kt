@@ -1,4 +1,4 @@
-package com.example.app404
+package com.example.appV2
 
 import android.content.Context
 import android.content.pm.PackageManager
@@ -27,7 +27,7 @@ class ShizukuEngine(private val context: Context) {
         fun requestPermissionIfNeeded() {
             try {
                 if (Shizuku.pingBinder() && Shizuku.checkSelfPermission() != PackageManager.PERMISSION_GRANTED) {
-                    Shizuku.requestPermission(404)
+                    Shizuku.requestPermission(V2)
                 }
             } catch (_: Throwable) { }
         }
@@ -55,14 +55,14 @@ class ShizukuEngine(private val context: Context) {
 
     private fun launchDaemonOnce() {
         try {
-            val cmd = "CLASSPATH=${context.packageCodePath} app_process /system/bin com.example.app404.ShizukuDaemon >/dev/null 2>&1 &"
+            val cmd = "CLASSPATH=${context.packageCodePath} app_process /system/bin com.example.appV2.ShizukuDaemon >/dev/null 2>&1 &"
             val m = Shizuku::class.java.getDeclaredMethod("newProcess", Array<String>::class.java, Array<String>::class.java, String::class.java); m.isAccessible = true
             (m.invoke(null, arrayOf("sh", "-c", cmd), null, null) as Process).waitFor()
         } catch (_: Throwable) { }
     }
 
     private suspend fun tryConnectAndListen(): Boolean = try {
-        val socket = Socket("127.0.0.1", 40499).apply { tcpNoDelay = true }
+        val socket = Socket("127.0.0.1", V299).apply { tcpNoDelay = true }
         val writer = PrintWriter(socket.getOutputStream(), true)
         daemonWriter = writer
         writer.println(if (prefs.engineEnabled()) "ON" else "OFF")

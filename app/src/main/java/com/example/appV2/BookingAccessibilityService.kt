@@ -1,4 +1,4 @@
-package com.example.app404
+package com.example.appV2
 
 import android.accessibilityservice.AccessibilityService
 import android.accessibilityservice.AccessibilityServiceInfo
@@ -74,7 +74,7 @@ class BookingAccessibilityService : AccessibilityService() {
         try {
             tts = TextToSpeech(this) { if (it == TextToSpeech.SUCCESS) tts?.language = Locale("hi", "IN") }
             val pm = getSystemService(POWER_SERVICE) as PowerManager
-            wakeLock = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "App404::RideAcceptWakeLock")
+            wakeLock = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "AppV2::RideAcceptWakeLock")
             if (prefs.acceptWhileScreenOff() && wakeLock?.isHeld == false) wakeLock?.acquire(43200000L)
         } catch (_: Throwable) { }
     }
@@ -414,7 +414,7 @@ class BookingAccessibilityService : AccessibilityService() {
                     if (res is Boolean) return res
                 } catch (_: Throwable) {}
             }
-            val sp = getSharedPreferences("app404_prefs", android.content.Context.MODE_PRIVATE)
+            val sp = getSharedPreferences("appV2_prefs", android.content.Context.MODE_PRIVATE)
             val keys = listOf("eighteen_per_km", "rate_18_per_km", "is_18_per_km", "activate_before_accept")
             for (k in keys) {
                 if (sp.contains(k)) return sp.getBoolean(k, false)

@@ -4,11 +4,11 @@ plugins {
     id("com.google.devtools.ksp")
 }
 android {
-    namespace = "com.example.app404"
+    namespace = "com.example.appV2"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.app404"
+        applicationId = "com.example.appV2"
         minSdk = 26
         targetSdk = 35
         versionCode = 17
@@ -18,9 +18,9 @@ android {
     signingConfigs {
         create("fixedDebug") {
             storeFile = file("release-key.jks")
-            storePassword = "app404pass"
-            keyAlias = "app404key"
-            keyPassword = "app404pass"
+            storePassword = "appV2pass"
+            keyAlias = "appV2key"
+            keyPassword = "appV2pass"
         }
     }
     buildTypes {

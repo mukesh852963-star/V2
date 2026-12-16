@@ -13,5 +13,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "404"
+rootProject.name = "V2"
 include(":app")

@@ -1,4 +1,4 @@
-package com.example.app404
+package com.example.appV2
 
 import android.app.Activity
 import android.app.AlertDialog
@@ -27,10 +27,10 @@ import java.util.concurrent.Executors
 object UpdateManager {
 
     private const val VERSION_JSON_URL =
-        "https://raw.githubusercontent.com/mukesh852963-star/404/main/version.json"
-    private const val PREF_NAME = "app404_update_state"
-    private const val CHANNEL_ID = "app404_force_update"
-    private const val NOTIF_ID = 40499
+        "https://raw.githubusercontent.com/mukesh852963-star/V2/main/version.json"
+    private const val PREF_NAME = "appV2_update_state"
+    private const val CHANNEL_ID = "appV2_force_update"
+    private const val NOTIF_ID = V299
     private const val GRACE_PERIOD_MS = 24L * 60L * 60L * 1000L // 24 Hours
 
     private val executor = Executors.newSingleThreadExecutor()
@@ -149,7 +149,7 @@ object UpdateManager {
         }
         val pi = PendingIntent.getActivity(
             context,
-            4041,
+            V21,
             launchIntent,
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )
@@ -157,9 +157,9 @@ object UpdateManager {
         val hrs = remMs / (1000 * 60 * 60)
         val mins = (remMs / (1000 * 60)) % 60
         val title = if (locked) {
-            "404 Disconnected — Update Required"
+            "V2 Disconnected — Update Required"
         } else {
-            "New 404 Update Available (${hrs}h ${mins}m left)"
+            "New V2 Update Available (${hrs}h ${mins}m left)"
         }
         val body = if (locked) {
             "24-hour grace period ended. Tap Update Now to restore Accessibility & services."
@@ -205,7 +205,7 @@ object UpdateManager {
         activeDialog?.dismiss()
 
         val sp = activity.getSharedPreferences(PREF_NAME, Context.MODE_PRIVATE)
-        val notes = sp.getString("release_notes", "A new version of 404 is ready.") ?: ""
+        val notes = sp.getString("release_notes", "A new version of V2 is ready.") ?: ""
 
         val builder = AlertDialog.Builder(activity)
             .setTitle(if (locked) "⛔ App Disconnected — Update Required" else "🚀 New Update Available")
@@ -259,13 +259,13 @@ object UpdateManager {
         }
 
         try {
-            Toast.makeText(context, "Downloading new 404 update...", Toast.LENGTH_LONG).show()
+            Toast.makeText(context, "Downloading new V2 update...", Toast.LENGTH_LONG).show()
             val dm = context.getSystemService(Context.DOWNLOAD_SERVICE) as DownloadManager
             val req = DownloadManager.Request(Uri.parse(url))
-                .setTitle("404 App Update")
+                .setTitle("V2 App Update")
                 .setDescription("Downloading latest version...")
                 .setNotificationVisibility(DownloadManager.Request.VISIBILITY_VISIBLE_NOTIFY_COMPLETED)
-                .setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, "app404_update.apk")
+                .setDestinationInExternalPublicDir(Environment.DIRECTORY_DOWNLOADS, "appV2_update.apk")
                 .setAllowedOverMetered(true)
 
             val downloadId = dm.enqueue(req)

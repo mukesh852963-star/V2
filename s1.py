@@ -1,5 +1,5 @@
 import pathlib, re
-bp = pathlib.Path("app/src/main/java/com/example/app404/BookingParser.kt")
+bp = pathlib.Path("app/src/main/java/com/example/appV2/BookingParser.kt")
 bt = bp.read_text()
 fn = '''    private fun extractFareDetails(lines: List<String>): Pair<Double?, String?> {
         val cur = Regex("""(\\+?\\s*(?:₹|rs\\.?|inr)\\s*([0-9]+(?:\\.[0-9]+)?)|(?:tip|extra|bonus|surge|incentive|add)\\s*[:\\-]?\\s*(?:₹|rs\\.?|inr)?\\s*([0-9]+(?:\\.[0-9]+)?))""", RegexOption.IGNORE_CASE)
